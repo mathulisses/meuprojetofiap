@@ -1,0 +1,1 @@
+"""Copywriting templates and examples."""
